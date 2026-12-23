@@ -1,6 +1,6 @@
 # Fallout-StreamDeck-Arduino
 
-<img align="right" width="380" src="ReadmeFile/gifv.gif" alt="Demo">
+<img align="right" width="380" src="ReadmeFile/thumbnail.jpg" alt="Fallout Stream Deck">
 
 A custom, open-source desktop Stream Deck built using the **Arduino GIGA R1 WiFi** and **GIGA Display Shield**.
 
@@ -13,6 +13,9 @@ The project includes both the Arduino firmware and a Python application running 
 - [Download the buttons design (remix, compatible with Cherry MX)](https://www.thingiverse.com/thing:7445382)
 
 ## Overview
+
+<img align="right" width="380" src="ReadmeFile/gifv.gif" alt="Demo">
+
 All components are fully customizable. The provided code already includes the following controls:
 
 ### Physical buttons controls:
@@ -44,7 +47,7 @@ Shortcuts to launch OBS, Steam, Google and Discord with a single tap.
 
 ## Requirements
 
-<img align="right" width="380" src="ReadmeFile/thumbnail.jpg" alt="Fallout Stream Deck">
+<img align="right" width="320" src="ReadmeFile/cad.png" alt="3D model of the Stream Deck">
 
 ### Hardware and software
 
@@ -133,6 +136,8 @@ Keep `monitor.py` running in the background while using the Stream Deck.
 - Use `camera.py` to identify your camera index. The OBS Virtual Camera is recommended.
 
 ## Connect
+
+<img align="right" width="140" src="ReadmeFile/pfp.jpeg" alt="Emma">
 
 Want to get in touch or see more?
 
