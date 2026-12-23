@@ -1,10 +1,6 @@
 # Fallout-StreamDeck-Arduino
 
-![Fallout Stream Deck](ReadmeFile/thumbnail.jpg)
-
-![Demo](ReadmeFile/gifv.gif)
-
-# StreamDeckPriv
+<img align="right" width="380" src="ReadmeFile/gifv.gif" alt="Demo">
 
 A custom, open-source desktop Stream Deck built using the **Arduino GIGA R1 WiFi** and **GIGA Display Shield**.
 
@@ -12,7 +8,7 @@ Inspired by Fallout's Pip-Boy, this project combines physical buttons, potentiom
 
 The project includes both the Arduino firmware and a Python application running on your PC.
 
-**Watch the project video:** [YouTube video](SOON)
+**Watch the project video:** coming soon
 - [Download the full 3D model here](https://www.thingiverse.com/thing:7445517)
 - [Download the buttons design (remix, compatible with Cherry MX)](https://www.thingiverse.com/thing:7445382)
 
@@ -47,6 +43,8 @@ Shortcuts to launch OBS, Steam, Google and Discord with a single tap.
 
 
 ## Requirements
+
+<img align="right" width="380" src="ReadmeFile/thumbnail.jpg" alt="Fallout Stream Deck">
 
 ### Hardware and software
 
@@ -94,6 +92,7 @@ Once uploaded, close Arduino IDE.
 Open PowerShell in the project directory and run:
 
 ```powershell
+cd .\PYTHON
 py -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
@@ -111,11 +110,17 @@ If you want to use OBS-related features:
 
 ### 5. Run the Python application
 
-Open PowerShell and navigate to the `PYTHON` folder:
+In the same PowerShell window, run:
+
+```powershell
+python monitor.py
+```
+
+If you opened a new window, first go to the project directory and run:
 
 ```powershell
 cd .\PYTHON
-python monitor.py
+.\.venv\Scripts\Activate.ps1
 ```
 
 Keep `monitor.py` running in the background while using the Stream Deck.
